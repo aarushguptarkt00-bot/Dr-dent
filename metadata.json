@@ -1,0 +1,6 @@
+{
+  "name": "Livor Dental Clinic",
+  "description": "Orthognathic surgery clinical cases archive, 3D virtual surgical planning, contact details, and direct WhatsApp consultation booking for Livor Dental Clinic.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
